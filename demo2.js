@@ -9,7 +9,9 @@ class Car extends React.Component {
       };
     }
     //add changeColor function here
-
+changeColor = () => {
+  this.setState({color: "blue"});
+}
     render() {
       return (
         <div>
@@ -19,8 +21,14 @@ class Car extends React.Component {
             {this.state.model}
             from {this.state.year}.
           </p>
-          
+          <button
+          type="button"
+          onClick={this.changeColor}>
+            Change Color
+          </button>
+
         </div>
+
       );
     }
   }
